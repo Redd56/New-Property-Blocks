@@ -11,7 +11,7 @@ namespace MaterialPropertyBlockAdditions;
 
 // this is mainly copied from Project Obsidian (allows for toggling the enabled of the types)
 
-[SettingCategory("DataModelChanges")]
+[SettingCategory("MaterialPropertyBlockAdditions")]
 [AutoRegisterSetting]
 public class PluginSettings : SettingComponent<PluginSettings>
 {
