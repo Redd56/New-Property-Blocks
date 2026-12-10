@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/redd/Projects/DataModelChanges/DataModelChanges/DataModelChanges.csproj",
+      "projectUniqueName": "/home/redd/Documents/synced/New-Property-Blocks/DataModelChanges/DataModelChanges.csproj",
       "projectName": "DataModelChanges",
-      "projectPath": "/home/redd/Projects/DataModelChanges/DataModelChanges/DataModelChanges.csproj",
+      "projectPath": "/home/redd/Documents/synced/New-Property-Blocks/DataModelChanges/DataModelChanges.csproj",
       "packagesPath": "/home/redd/.nuget/packages/",
-      "outputPath": "/home/redd/Projects/DataModelChanges/DataModelChanges/obj/",
+      "outputPath": "/home/redd/Documents/synced/New-Property-Blocks/DataModelChanges/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/redd/.nuget/NuGet/NuGet.Config"
