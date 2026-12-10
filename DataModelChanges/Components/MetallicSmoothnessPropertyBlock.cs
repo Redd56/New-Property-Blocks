@@ -1,7 +1,7 @@
 using FrooxEngine;
 using Renderite.Shared;
 
-namespace DataModelChanges.Components;
+namespace MaterialPropertyBlockAdditions.Components;
 
 [Category(["Assets/Material Property Blocks"])]
 public class MetallicSmoothnessPropertyBlock : MaterialPropertyBlockProvider

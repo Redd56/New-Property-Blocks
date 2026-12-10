@@ -1,7 +1,7 @@
 using FrooxEngine;
 using FrooxEngine.UIX;
 
-namespace DataModelChanges.Components;
+namespace MaterialPropertyBlockAdditions.Components;
 
 // doesnt work, quite sad
 // should have worked though

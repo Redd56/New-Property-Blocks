@@ -1,7 +1,7 @@
 using Elements.Core;
 using FrooxEngine;
 
-namespace DataModelChanges.Components;
+namespace MaterialPropertyBlockAdditions.Components;
 
 [Category(["Assets/Material Property Blocks"])]
 public class TintPropertyBlock : MaterialPropertyBlockProvider

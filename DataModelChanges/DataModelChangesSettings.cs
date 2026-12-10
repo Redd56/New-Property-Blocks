@@ -7,7 +7,7 @@ using Elements.Assets;
 using System.Reflection;
 using System.Threading.Tasks;
 
-namespace DataModelChanges;
+namespace MaterialPropertyBlockAdditions;
 
 // this is mainly copied from Project Obsidian (allows for toggling the enabled of the types)
 
