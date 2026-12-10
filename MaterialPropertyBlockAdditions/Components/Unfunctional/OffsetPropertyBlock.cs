@@ -36,7 +36,7 @@ public class OffsetPropertyBlock : MaterialPropertyBlockProvider
 
 	public override void BuildInspectorUI(UIBuilder ui)
 	{
+		ui.Text("<color=hero.red>Doesnt Work?\nseems like it should, but still doesnt.</color>");
 		base.BuildInspectorUI(ui);
-		ui.Text("<color=hero.red>Doesnt Work?</color>");
 	}
 }

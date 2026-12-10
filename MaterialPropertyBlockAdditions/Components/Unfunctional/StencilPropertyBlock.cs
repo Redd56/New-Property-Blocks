@@ -40,7 +40,7 @@ public class StencilPropertyBlock : MaterialPropertyBlockProvider
 
 	public override void BuildInspectorUI(UIBuilder ui)
 	{
+		ui.Text("<color=hero.red>Doesnt Work?\nDoes nothing for some reason</color>");
 		base.BuildInspectorUI(ui);
-		ui.Text("<color=hero.red>Doesnt Work?</color>");
 	}
 }
