@@ -21,24 +21,24 @@ public class PluginSettings : SettingComponent<PluginSettings>
 	[SettingIndicatorProperty(null, null, null, null, false, 0L)]
 	public readonly Sync<bool> PluginLoaded;
 
-	private static AssemblyTypeRegistry dmcRegistry;
+	private static AssemblyTypeRegistry mpbaRegistry;
 
 	private static List<AssemblyTypeRegistry> coreAssemblies;
 
 	protected override void OnStart()
 	{
-		var dmcRegistry = GetDMCRegistry();
-		if (PluginLoaded.Value == false && dmcRegistry != null && coreAssemblies.Contains(dmcRegistry))
+		var mpbaRegistry = GetMPBARegistry();
+		if (PluginLoaded.Value == false && mpbaRegistry != null && coreAssemblies.Contains(mpbaRegistry))
 		{
 			TogglePluginLoaded();
 		}
-		else if (PluginLoaded.Value == true && dmcRegistry != null && !coreAssemblies.Contains(dmcRegistry))
+		else if (PluginLoaded.Value == true && mpbaRegistry != null && !coreAssemblies.Contains(mpbaRegistry))
 		{
 			TogglePluginLoaded();
 		}
 	}
 
-	private AssemblyTypeRegistry GetDMCRegistry()
+	private AssemblyTypeRegistry GetMPBARegistry()
 	{
 		if (coreAssemblies == null)
 		{
@@ -49,15 +49,15 @@ public class PluginSettings : SettingComponent<PluginSettings>
 				return null;
 			}
 		}
-		if (dmcRegistry == null)
+		if (mpbaRegistry == null)
 		{
-			dmcRegistry = coreAssemblies.FirstOrDefault(assembly => assembly.Assembly == Assembly.GetExecutingAssembly());
-			if (dmcRegistry == null)
+			mpbaRegistry = coreAssemblies.FirstOrDefault(assembly => assembly.Assembly == Assembly.GetExecutingAssembly());
+			if (mpbaRegistry == null)
 			{
-				UniLog.Error("DataModelChanges registry is null!");
+				UniLog.Error("MaterialPropertyBlockAdditions registry is null!");
 			}
 		}
-		return dmcRegistry;
+		return mpbaRegistry;
 	}
 
 	[SettingProperty(null, null, null, false, 0L, null, null)]
@@ -66,18 +66,18 @@ public class PluginSettings : SettingComponent<PluginSettings>
 	{
 		UniLog.Log("Toggling plugin loaded");
 
-		if (GetDMCRegistry() is AssemblyTypeRegistry dmcRegistry)
+		if (GetMPBARegistry() is AssemblyTypeRegistry mpbaRegistry)
 		{
-			if (coreAssemblies.Contains(dmcRegistry))
+			if (coreAssemblies.Contains(mpbaRegistry))
 			{
-				UniLog.Log("Removing DataModelChanges registry");
-				coreAssemblies.Remove(dmcRegistry);
+				UniLog.Log("Removing MaterialPropertyBlockAdditions registry");
+				coreAssemblies.Remove(mpbaRegistry);
 				PluginLoaded.Value = false;
 			}
-			else if (!coreAssemblies.Contains(dmcRegistry))
+			else if (!coreAssemblies.Contains(mpbaRegistry))
 			{
-				UniLog.Log("Adding DataModelChanges registry");
-				coreAssemblies.Add(dmcRegistry);
+				UniLog.Log("Adding MaterialPropertyBlockAdditions registry");
+				coreAssemblies.Add(mpbaRegistry);
 				PluginLoaded.Value = true;
 			}
 			try
