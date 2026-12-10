@@ -1,0 +1,11 @@
+/home/redd/Projects/DataModelChanges/DataModelChanges/bin/Debug/net11.0/DataModelChanges.deps.json
+/home/redd/Projects/DataModelChanges/DataModelChanges/bin/Debug/net11.0/DataModelChanges.dll
+/home/redd/Projects/DataModelChanges/DataModelChanges/bin/Debug/net11.0/DataModelChanges.pdb
+/home/redd/Projects/DataModelChanges/DataModelChanges/obj/Debug/net11.0/DataModelChanges.csproj.AssemblyReference.cache
+/home/redd/Projects/DataModelChanges/DataModelChanges/obj/Debug/net11.0/DataModelChanges.GeneratedMSBuildEditorConfig.editorconfig
+/home/redd/Projects/DataModelChanges/DataModelChanges/obj/Debug/net11.0/DataModelChanges.csproj.CoreCompileInputs.cache
+/home/redd/Projects/DataModelChanges/DataModelChanges/obj/Debug/net11.0/DataModelChanges.dll
+/home/redd/Projects/DataModelChanges/DataModelChanges/obj/Debug/net11.0/refint/DataModelChanges.dll
+/home/redd/Projects/DataModelChanges/DataModelChanges/obj/Debug/net11.0/DataModelChanges.pdb
+/home/redd/Projects/DataModelChanges/DataModelChanges/obj/Debug/net11.0/ref/DataModelChanges.dll
+/home/redd/Projects/DataModelChanges/DataModelChanges/obj/Debug/net11.0/DataMode.B67AFDD6.Up2Date
