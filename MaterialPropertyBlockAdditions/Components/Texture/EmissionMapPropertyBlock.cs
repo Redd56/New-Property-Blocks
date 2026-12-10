@@ -1,5 +1,6 @@
 using Elements.Core;
 using FrooxEngine;
+using Renderite.Shared;
 
 namespace MaterialPropertyBlockAdditions.Components;
 
@@ -27,6 +28,6 @@ public class EmissionMapPropertyBlock : MaterialPropertyBlockProvider
 
     protected override void UpdateMaterialBlock(ref MaterialUpdateWriter writer)
     {
-        writer.UpdateTexture(_EmissionMap, EmissionMap);
+        writer.UpdateTexture(_EmissionMap, EmissionMap, ColorProfile.sRGB, ColorProfileRequirement.Default);
     }
 }
