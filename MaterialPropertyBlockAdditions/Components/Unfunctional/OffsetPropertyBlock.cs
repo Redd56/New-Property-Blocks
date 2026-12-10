@@ -5,7 +5,7 @@ namespace MaterialPropertyBlockAdditions.Components;
 
 // this doesnt seem to work, not sure why though
 
-[Category(["Assets/Material Property Blocks"])]
+[Category(["Assets/Material Property Blocks/Broken"])]
 public class OffsetPropertyBlock : MaterialPropertyBlockProvider
 {
 	public readonly Sync<float> OffsetFactor = new();

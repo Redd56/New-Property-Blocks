@@ -6,7 +6,7 @@ namespace MaterialPropertyBlockAdditions.Components;
 // doesnt work, quite sad
 // should have worked though
 
-[Category(["Assets/Material Property Blocks"])]
+[Category(["Assets/Material Property Blocks/Broken"])]
 public class StencilPropertyBlock : MaterialPropertyBlockProvider
 {
 	public readonly Sync<byte> StencilID = new();
