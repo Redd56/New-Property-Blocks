@@ -23,6 +23,12 @@ public class AlphaCutoffPropertyBlock : MaterialPropertyBlockProvider
 		}
 	}
 
+	protected override void OnAwake()
+	{
+		base.OnAwake();
+		Cutoff.Value = 0.5f;
+	}
+
 	protected override void UpdateMaterialBlock(ref MaterialUpdateWriter writer)
 	{
 		writer.UpdateFloat(_Cutoff, Cutoff);

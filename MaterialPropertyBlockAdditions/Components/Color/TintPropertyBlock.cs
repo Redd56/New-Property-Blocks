@@ -24,6 +24,12 @@ public class TintPropertyBlock : MaterialPropertyBlockProvider
 		}
 	}
 
+	protected override void OnAwake()
+	{
+		base.OnAwake();
+		Tint.Value = colorX.White;
+	}
+
 	protected override void UpdateMaterialBlock(ref MaterialUpdateWriter writer)
 	{
 		writer.UpdateColor(_Tint, Tint);

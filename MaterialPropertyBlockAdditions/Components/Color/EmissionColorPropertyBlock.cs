@@ -24,6 +24,12 @@ public class EmissionColorPropertyBlock : MaterialPropertyBlockProvider
         }
     }
 
+	protected override void OnAwake()
+	{
+		base.OnAwake();
+		EmissionColor.Value = colorX.Black;
+	}
+
     protected override void UpdateMaterialBlock(ref MaterialUpdateWriter writer)
     {
         writer.UpdateColor(_EmissionColor, EmissionColor);

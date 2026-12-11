@@ -28,6 +28,13 @@ public class MetallicSmoothnessPropertyBlock : MaterialPropertyBlockProvider
 		}
 	}
 
+	protected override void OnAwake()
+	{
+		base.OnAwake();
+		Metallic.Value = 0f;
+		Smoothness.Value = 0.25f;
+	}
+
 	protected override void UpdateMaterialBlock(ref MaterialUpdateWriter writer)
 	{
 		writer.UpdateFloat(_Metallic, Metallic);

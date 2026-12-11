@@ -24,6 +24,12 @@ public class ColorPropertyBlock : MaterialPropertyBlockProvider
 		}
 	}
 
+	protected override void OnAwake()
+	{
+		base.OnAwake();
+		Color.Value = colorX.White;
+	}
+
 	protected override void UpdateMaterialBlock(ref MaterialUpdateWriter writer)
 	{
 		writer.UpdateColor(_Color, Color);

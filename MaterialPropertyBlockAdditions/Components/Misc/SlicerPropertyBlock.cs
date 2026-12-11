@@ -37,6 +37,13 @@ public class SlicerPropertyBlock : MaterialPropertyBlockProvider
 		}
 	}
 
+	protected override void OnAwake()
+	{
+		base.OnAwake();
+		EdgeColor.Value = colorX.White;
+		EdgeEmissiveColor.Value = colorX.Black;
+	}
+
 	protected override void UpdateMaterialBlock(ref MaterialUpdateWriter writer)
 	{
 		Span<float4> _slicers = writer.AllocateFloat4Array(_Slicers, 8);
