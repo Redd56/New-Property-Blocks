@@ -9,9 +9,21 @@ public class SlicerPropertyBlock : MaterialPropertyBlockProvider
 	public readonly Sync<bool> HideSlicers = new();
 	public readonly SyncList<PBS_Slice.Slicer> Slicers = new();
 
+	public readonly Sync<float> EdgeTransitionStart = new();
+	public readonly Sync<float> EdgeTransitionEnd = new();
+
+	public readonly Sync<colorX> EdgeColor = new();
+	public readonly Sync<colorX> EdgeEmissiveColor = new();
+
 	private static bool _propertyInitializationState;
 
 	private static MaterialProperty _Slicers = new MaterialProperty("_Slicers");
+
+	private static MaterialProperty _EdgeTransitionStart = new MaterialProperty("_EdgeTransitionStart");
+	private static MaterialProperty _EdgeTransitionEnd = new MaterialProperty("_EdgeTransitionEnd");
+
+	private static MaterialProperty _EdgeColor = new MaterialProperty("_EdgeColor");
+	private static MaterialProperty _EdgeEmissionColor = new MaterialProperty("_EdgeEmissionColor");
 
 	public override bool PropertiesInitialized
 	{
@@ -38,5 +50,11 @@ public class SlicerPropertyBlock : MaterialPropertyBlockProvider
 		{
 			_slicers[j] = float4.Zero;
 		}
+
+		writer.UpdateFloat(_EdgeTransitionStart, EdgeTransitionStart);
+		writer.UpdateFloat(_EdgeTransitionEnd, EdgeTransitionEnd);
+
+		writer.UpdateColor(_EdgeColor, EdgeColor);
+		writer.UpdateColor(_EdgeEmissionColor, EdgeEmissiveColor);
 	}
 }
